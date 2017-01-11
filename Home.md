@@ -4,7 +4,7 @@ Bantu languages are very similar in structure and vocabulary. So similar that I 
 
 It is premised that intra-Bantu language translation should be simpler because of their similarities.
 
-The most authoritative Chichewa language researcher at the moment is [Dr Steven Paas](http://www.chichewadictionary.org/).
+The most active Chichewa language researcher at the moment is [Dr Steven Paas](http://www.chichewadictionary.org/).
 
 ## Roadmap
 The first task will be to identify and fork a pre-existing online language database that could serve our purposes.
