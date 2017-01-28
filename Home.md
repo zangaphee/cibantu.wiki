@@ -6,5 +6,11 @@ It is premised that intra-Bantu language translation should be simpler because o
 
 The most active Chichewa language researcher at the moment is [Dr Steven Paas](http://www.chichewadictionary.org/).
 
+## Features
+1. It is proposed to allow online editing of grammar (EBNF?)
+2. It is proposed to allow online editing of vocabulary
+3. It is proposed to allow online translation between supported languages
+4. It is proposed to have API's for all the above features.
+
 ## Roadmap
 The first task will be to identify and fork a pre-existing online language database that could serve our purposes.
