@@ -14,4 +14,4 @@ The most active Chichewa language researcher at the moment is [Dr Steven Paas](h
 5. A useful feature for language researchers might be some way of measuring the distance between ciBantu languages depending on the degree of similarities of morphological and other linguistic aspects.
 
 ## Roadmap
-The first task will be to identify and fork a pre-existing online language database that could serve our purposes.
+The first task is to research on similar projects or sub-projects e.g. pre-existing EBNF parsers and language databases that could serve our purposes.
