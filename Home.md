@@ -10,7 +10,8 @@ The most active Chichewa language researcher at the moment is [Dr Steven Paas](h
 1. It is proposed to allow online editing of grammar (EBNF?)
 2. It is proposed to allow online editing of vocabulary
 3. It is proposed to allow online translation between supported languages
-4. It is proposed to have API's for all the above features.
+4. It is proposed to have API's for all the above features
+5. A useful feature for language researchers might be some way of measuring the distance between ciBantu languages depending on the degree of similarities of morphological and other linguistic aspects.
 
 ## Roadmap
 The first task will be to identify and fork a pre-existing online language database that could serve our purposes.
